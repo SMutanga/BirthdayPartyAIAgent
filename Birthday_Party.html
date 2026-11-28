@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  margin: 0;
+  background-color: ivory;
+}
+header {
+  text-align: center;
+  color: darkblue;
+}
+.banner {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+}
+h3 {
+  text-align: center;
+  color: darkblue;
+}
+.party-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+.detail-card {
+  padding: 20px;
+  background-color: white;
+  border: 2px solid darkblue;
+  border-radius: 12px;
+  text-align: center;
+}
+.detail-card h3 {
+  margin-top: 0;
+}
+@media (max-width: 700px) {
+  .party-details {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+  <header>
+    <img class="banner" src="birthdayparty.jpg" alt="Birthday party celebration">
+    <h1>You're Invited!</h1>
+    <h2>To a Top-Secret Surprise Birthday Party!</h2>
+  </header>
+  <h3> Prepare for a night of great food, music, and activities!</h3>
+  <main class="party-details">
+    <section class="detail-card">
+      <h3>When</h3>
+      <p>9:00 PM CST</p>
+      <p>Please arrive about 15 minutes early</p>
+    </section>
+    <section class="detail-card">
+      <h3>Where</h3>
+      <p>Penelope's Place</p>
+      <p>Arkansas City KS, 67005</p>
+    </section>
+    <section class="detail-card">
+      <h3>Details</h3>
+      <p>Music, food, and activities will be provided</p>
+      <p>For more information, refer to the AI Agent</p>
+    </section>
+  </main>
+  <script type="text/javascript">
+    (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '6aefb36c8fead3cce26b25e0' },
+          url: 'https://general-runtime.voiceflow.com',
+          voice: {
+            url: 'https://runtime-api.voiceflow.com'
+          }
+        });
+      };
+      v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs';
+      v.type = 'text/javascript';
+      s.parentNode.insertBefore(v, s);
+    })(document, 'script');
+  </script>
+</body>
+</html>
+
+
+
